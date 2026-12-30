@@ -41,7 +41,7 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested.
 
 ## Where the look comes from
 
-Paint over concrete block is common in student halls. One university's [building standards](https://www.shsu.edu/dept/facilities-management/ae-guidelines/ae-guidelines-2017/Division%209%20Finishes%202-17-17.pdf) ask for it. The look was made by eye.
+Paint over concrete block is common in student halls. New York's [residence hall guidelines](https://www.dasny.org/sites/default/files/inline-files/DASNY_College_and_University_Residence_Hall_Design_Guidelines.pdf) recommend it, in semi-gloss or gloss paint. The look was made by eye.
 
 ## Rebuilding it
 
